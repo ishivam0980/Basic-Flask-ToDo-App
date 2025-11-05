@@ -1,0 +1,22 @@
+/* General styling for the body */
+body {
+    background-color: #f8f9fa;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Styling for completed tasks */
+.task-completed s {
+    color: #6c757d; /* Muted text color */
+    text-decoration: line-through;
+}
+
+/* Custom styling for the card header */
+.card-header {
+    background-color: #007bff;
+    color: white;
+}
+
+/* Ensure icons are vertically aligned */
+.list-group-item i {
+    vertical-align: middle;
+}
